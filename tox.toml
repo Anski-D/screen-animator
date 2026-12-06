@@ -1,6 +1,6 @@
 env_list = [
     { product = [
-            {prefix = "3.", start = 13, stop = 14},
+            {prefix = "3.", start = 13, stop = 15},
             {prefix = "pygame2.", start = 5, stop = 5},
     ] },
     "pre-commit",
