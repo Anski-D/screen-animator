@@ -1,16 +1,8 @@
 #!/usr/bin/env bash
 # === USER INPUTS ===
-LOG_DIR=logs
-LOG_FILE=screen-animator.log
+LOG=.screen_animator.log
 SCRIPT_BIN=.venv/bin/screen-animator
 # ===================
-
-LOG=$LOG_DIR/$LOG_FILE
-
-if [ ! -d $LOG_DIR ]
-then
-  mkdir $LOG_DIR
-fi
 
 echo "=======================" | tee -a $LOG
 echo "=== SCREEN-ANIMATOR ===" | tee -a $LOG

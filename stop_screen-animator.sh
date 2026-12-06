@@ -1,13 +1,6 @@
 #!/usr/bin/env bash
-LOG_DIR=logs
-LOG_FILE=screen-animator.log
-LOG=$LOG_DIR/$LOG_FILE
+LOG=.screen_animator.log
 PID_FILE=.pid
-
-if [ ! -d $LOG_DIR ]
-then
-  mkdir $LOG_DIR
-fi
 
 echo "=======================" | tee -a $LOG
 echo "=== SCREEN-ANIMATOR ===" | tee -a $LOG
